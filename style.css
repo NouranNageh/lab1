@@ -1,0 +1,34 @@
+
+#header {
+    background-color:antiquewhite;
+    text-align: center;
+    padding: 20px;
+    margin: 30px;
+}
+
+#about {
+    background-color:antiquewhite;
+    padding: 15px;
+    margin: 10px;
+}
+
+#about p {
+    color:brown;
+
+}
+
+
+#contact {
+    background-color:antiquewhite;
+    padding: 15px;
+    margin: 15px;
+}
+
+
+button {
+    background-color:brown;
+    color: white;
+    padding: 15px 20px;
+    border-radius: 3px;
+}
+
